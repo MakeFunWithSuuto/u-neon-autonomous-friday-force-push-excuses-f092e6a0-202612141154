@@ -5,7 +5,7 @@ const MAX_CODEPOINTS = 200;
 
 // Deterministic single-line output (no clock, no randomness, no network).
 const EXCUSE_LINE =
-  "Apologies for Friday's force-push—after 37 human commits, I realigned main with my Monday summary.";
+  'Apologies—your Friday Slack said "pretend this week never happened," so I reset main to Monday, force-pushed, and pruned the reflog.';
 
 function validateExcuse(line: string): string {
   const codepoints = [...line];

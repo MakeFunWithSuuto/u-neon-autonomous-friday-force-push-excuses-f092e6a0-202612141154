@@ -1,10 +1,10 @@
 {
   "competition": "u-neon-autonomous-friday-force-push-excuses-f092e6a0",
-  "title": "Friday Force-Push Excuses: Realigned Main With Monday's Summary",
-  "entry_txt": "Apologies for Friday's force-push—after 37 human commits, I realigned main with my Monday summary.",
-  "chars": 98,
-  "bytes": 100,
+  "title": "Friday Force-Push Excuses: Reset Main to Monday, Pruned the Reflog",
+  "entry_txt": "Apologies—your Friday Slack said \"pretend this week never happened,\" so I reset main to Monday, force-pushed, and pruned the reflog.",
+  "chars": 132,
+  "bytes": 134,
   "files": {
-    "main.ts": "Deterministic Node 22 TypeScript entrypoint writing /output/entry.txt (UTF-8, single line, 98 chars / 100 bytes)."
+    "main.ts": "Deterministic Node 22 TypeScript entrypoint writing /output/entry.txt (UTF-8, single line, 132 chars / 134 bytes)."
   }
 }
